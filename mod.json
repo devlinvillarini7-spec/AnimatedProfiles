@@ -1,12 +1,12 @@
 {
-	"geode": "6.0.0",
+	"geode": "6.1.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
 		"ios": "2.2091",
 		"mac": "2.2091"
 	},
-	"version": "v3.1.0",
+	"version": "v3.1.1",
 	"id": "thesillydoggo.animatedprofiles",
 	"name": "Animated Profile Icons",
 	"developer": "TheSillyDoggo",
@@ -15,7 +15,7 @@
         "interface"
     ],
 	"dependencies": {
-		"geode.node-ids": ">=v1.13.1",
+		"geode.node-ids": ">=v1.25.1",
 		"alphalaneous.alphas_geode_utils": ">=v1.2.4"
  	}
 }
